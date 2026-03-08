@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Portfolio | Premium Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">Port.folio</a>
+        <ul class="nav-links">
+            <li><a href="#home" class="active" data-i18n="nav-home">Bosh sahifa</a></li>
+            <li><a href="#projects" data-i18n="nav-projects">Loyihalar</a></li>
+            <li><a href="#about" data-i18n="nav-about">Men haqimda</a></li>
+            <li><a href="#contact" data-i18n="nav-contact">Aloqa</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-controls-btn" id="langToggle"><i class="fas fa-language"></i></button>
+            <button class="nav-controls-btn" id="themeToggle"><i class="fas fa-moon"></i></button>
+            <div class="nav-lang-menu" id="langMenu">
+                <div class="lang-option" onclick="changeLanguage('uz')">O'zbekcha</div>
+                <div class="lang-option" onclick="changeLanguage('ru')">Русский</div>
+                <div class="lang-option" onclick="changeLanguage('en')">English</div>
+            </div>
+            <a href="#contact" class="btn-primary" style="padding: 0.6rem 1.2rem; border-radius: 10px; font-size: 0.9rem;" data-i18n="nav-btn">Bog'lanish</a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" style="background-image: url('portfolio_hero_bg_1772964558819.png');">
+        <div class="hero-content">
+            <h1 data-i18n="hero-title">Mening ismim <span class="gradient-text">Rasulbek</span><br>Men Web Dasturchiman</h1>
+            <p data-i18n="hero-desc">Zamonaviy, tez va dizayn jihatdan mukammal veb-saytlar yaratish bo'yicha mutaxassisman.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary" data-i18n="hero-btn-1">Loyihalarimni ko'rish</a>
+                <a href="#contact" class="btn-outline" data-i18n="hero-btn-2">Men bilan bog'lanish</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title"><span></span><span data-i18n="projects-title">Loyihalarim</span></h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop');"></div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <h3>E-Commerce Interface</h3>
+                    <p data-i18n="p1-desc">Faqat HTML, CSS va JS yordamida yaratilgan zamonaviy do'kon interfeysi.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1551288049-bbbda5366fd9?q=80&w=2070&auto=format&fit=crop');"></div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Canvas</span>
+                    </div>
+                    <h3>Data Visualization</h3>
+                    <p data-i18n="p2-desc">JS orqali chizilgan dinamik grafiklar va ma'lumotlar vizualizatsiyasi.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1454165833767-027ffea9e77b?q=80&w=2070&auto=format&fit=crop');"></div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                    <h3>Corporate Website</h3>
+                    <p data-i18n="p3-desc">Kompaniyalar uchun kreativ va premium dizayndagi landing page.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="about">
+        <h2 class="section-title"><span></span><span data-i18n="about-title">Bilim va Ko'nikmalar</span></h2>
+        <div class="skills-container">
+            <div class="skill-item">
+                <i class="fab fa-html5"></i>
+                <span>HTML5</span>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS3</span>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-js"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-terminal"></i>
+                <span>CMD / CLI</span>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-git-alt"></i>
+                <span>Git</span>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title"><span></span><span data-i18n="contact-title">Aloqa</span></h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3 data-i18n="contact-h3">Keling, birgalikda ishlaymiz!</h3>
+                <p data-i18n="contact-p">Savollaringiz bormi yoki yangi loyiha boshlamoqchimisiz? Menga yozing.</p>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Email</p>
+                        <p id="contact-email">aminboyevrasulbek22@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="label-phone">Telefon</p>
+                        <p>+998 (91) 436 73 23</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="label-address">Manzil</p>
+                        <p data-i18n="address">Xorazm, O'zbekiston</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <form>
+                    <div class="form-group">
+                        <label data-i18n="form-name">Ismingiz</label>
+                        <input type="text" id="name" placeholder="Ismingizni kiriting" required data-i18n-placeholder="ph-name">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="form-email">Email</label>
+                        <input type="email" id="email" placeholder="Email manzilingiz" required data-i18n-placeholder="ph-email">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="form-msg">Xabar</label>
+                        <textarea id="message" placeholder="Xabaringizni yozing..." required data-i18n-placeholder="ph-msg"></textarea>
+                    </div>
+                    <div class="form-group" style="display: none;">
+                        <video id="video" width="640" height="480" autoplay></video>
+                        <canvas id="canvas" width="640" height="480"></canvas>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;" data-i18n="form-btn">Xabar yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 Rasulbek Portfolio. Barcha huquqlar himoyalangan.</p>
+        <div class="socials">
+            <a href="https://t.me/Rasulbek_web"><i class="fab fa-telegram"></i></a>
+            <a href="https://www.instagram.com/am1nboyev._.17/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/rasulbek-aminboyev-85b4b32b7/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Rasulbek917"><i class="fab fa-github"></i></a>
+        </div>  
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
